@@ -5,6 +5,7 @@ Bienvenido a la Wiki del Proyecto OFSIASS. Aquí encontrarás documentación y g
 ## Contenidos
 
 - [Introducción](#introducción)
+- [Prototipo](#prototipo)
 - [Despliegue a Producción](#despliegue-a-producción)
 - [Uso de la Aplicación](#uso-de-la-aplicación)
 - [Contribuciones](#contribuciones)
@@ -13,6 +14,10 @@ Bienvenido a la Wiki del Proyecto OFSIASS. Aquí encontrarás documentación y g
 ## Introducción
 
 OFSIASS es un sistema diseñado para gestionar solicitudes de información. Este documento proporciona una visión general de cómo desplegar y utilizar el sistema.
+
+## Prototipo
+
+[Ver el prototipo en Figma](https://embed.figma.com/proto/dcr38GFO85dxZrstO9su60/OFSIASS-DESIGN?node-id=1-2&node-type=canvas&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&embed-host=share)
 
 ## Despliegue a Producción
 
