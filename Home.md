@@ -27,7 +27,7 @@ Para desplegar la aplicación en un servidor de producción, sigue los pasos des
 Después de instalar y ejecutar la aplicación, los usuarios pueden realizar las siguientes acciones:
 - Realizar solicitudes.
 - Revisar el estado de las solicitudes.
-- Administrar usuarios.
+- Administrar usuarios, fincas, productos y proveedores.
 
 ## FAQ
 
