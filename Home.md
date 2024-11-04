@@ -8,7 +8,6 @@ Bienvenido a la Wiki del Proyecto OFSIASS. Aquí encontrarás documentación y g
 - [Prototipo](#prototipo)
 - [Despliegue a Producción](#despliegue-a-producción)
 - [Uso de la Aplicación](#uso-de-la-aplicación)
-- [Contribuciones](#contribuciones)
 - [FAQ](#faq)
 
 ## Introducción
@@ -29,10 +28,6 @@ Después de instalar y ejecutar la aplicación, los usuarios pueden realizar las
 - Realizar solicitudes.
 - Revisar el estado de las solicitudes.
 - Administrar usuarios.
-
-## Contribuciones
-
-Si deseas contribuir al proyecto, por favor revisa las pautas de contribución en [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## FAQ
 
